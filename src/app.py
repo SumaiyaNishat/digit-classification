@@ -17,6 +17,8 @@ import pandas as pd # Still useful for label distribution, etc.
 import threading
 import traceback
 
+import utils.transport
+import utils.session
 # --- Configuration ---
 APP_NAME = "Digit Classification"
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
